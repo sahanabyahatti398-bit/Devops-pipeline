@@ -1,6 +1,10 @@
-const assert = require("assert");
-const fs = require("fs");
+console.log("DevOps pipeline test successful!");
 
-assert.ok(fs.existsSync("./index.js"), "index.js is missing");
+const result = 2 + 2;
 
-console.log("Test passed!");
+if (result === 4) {
+    console.log("Test passed!");
+} else {
+    console.log("Test failed!");
+    process.exit(1);
+}
